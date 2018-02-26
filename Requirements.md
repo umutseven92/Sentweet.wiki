@@ -18,5 +18,5 @@
 1. The project should use open source libraries and credit them.
 2. The project should be fast and responsive.
 3. The project should be flashy and modern looking.
-4. The project should be responsive and mobile friendly.
+4. The project should be mobile friendly.
 5. The project should be accurate enough so a user can get a general idea what twitter users think about a certain topic. 
