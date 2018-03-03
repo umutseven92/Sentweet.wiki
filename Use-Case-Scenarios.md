@@ -11,3 +11,6 @@
 1. Nazlı can repeat this process as long as necessary, for example, instead of **X Company**, she may input the celebrity that they are planning on using in the advertisement.
 1. After she is done, Nazlı closes the browser/tab.
 
+![Scenario 1](https://raw.githubusercontent.com/umutseven92/SWE573/master/docs/images/UseCase1.png)
+
+
