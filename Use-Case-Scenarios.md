@@ -13,4 +13,19 @@
 
 ![Scenario 1](https://raw.githubusercontent.com/umutseven92/SWE573/master/docs/images/UseCase1.png)
 
+### Scenario 2
+
+**Our persona for this scenario** is **Tolgun**, who is a freelance cryptocurrency trader. To decide on which currency to invest in, he has to predict which coins are getting popular.
+
+1. Tolgun opens the web site.
+1. He inputs **DogeCoin** as the input.
+1. He chooses **All Countries**, as he needs global opinions.
+1. He chooses a time range.
+1. He presses the **Load** button.
+1. The system shows Tolgun the public opinion about DogeCoin as a line chart, in his chosen time range.
+1. Tolgun can repeat this process as long as necessary, for example, instead of DogeCoin, he may input **Bitcoin** or **Ripple**.
+1. After he is done, Tolgun closes the browser/tab.
+
+![Scenario 2](https://raw.githubusercontent.com/umutseven92/SWE573/master/docs/images/UseCase2.png)
+
 
