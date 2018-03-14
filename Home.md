@@ -1,1 +1,1 @@
-Welcome to the SWE573 wiki!
+This is the wiki page for Luscinia, a sentiment analyzer using Twitter. Here you can find all the pages that make up the design documents, like requirements, charts and mockups. You can also check out the weekly logs to get an understanding on how the project was built.
