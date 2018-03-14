@@ -13,6 +13,8 @@
 
 ![Scenario 1](https://raw.githubusercontent.com/umutseven92/SWE573/master/docs/images/UseCase1.png)
 
+***
+
 ### Scenario 2
 
 **Our persona for this scenario** is **Tolgun**, who is a freelance cryptocurrency trader. To decide on which currency to invest in, he has to predict which coins are getting popular.
