@@ -11,7 +11,7 @@
 1. Nazlı can repeat this process as long as necessary, for example, instead of **X Company**, she may input the celebrity that they are planning on using in the advertisement.
 1. After she is done, Nazlı closes the browser/tab.
 
-![Scenario 1](https://raw.githubusercontent.com/umutseven92/SWE573/master/docs/images/UseCase1.png)
+![Scenario 1](https://s3.amazonaws.com/sentweet-s3/images/UseCase1.png)
 
 ***
 
@@ -28,6 +28,6 @@
 1. Tolgun can repeat this process as long as necessary, for example, instead of DogeCoin, he may input **Bitcoin** or **Ripple**.
 1. After he is done, Tolgun closes the browser/tab.
 
-![Scenario 2](https://raw.githubusercontent.com/umutseven92/SWE573/master/docs/images/UseCase2.png)
+![Scenario 2](https://s3.amazonaws.com/sentweet-s3/images/UseCase2.png)
 
 
